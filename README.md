@@ -49,6 +49,6 @@ python3 plot_figures.py generated-figures
 The script writes level-indicators.pdf and exact-rows-1600.pdf in the specified directory (generated-figures). These correspond to the black-and-white level indicators and the color plot of the exact rows at N=1600N=1600.
 Contact
 
-Author: Andrei R. Shishkovskii
+Author: Andrey R. Shishkovskii
 
 Status: Independent Researcher
